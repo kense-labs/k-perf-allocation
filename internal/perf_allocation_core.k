@@ -1,4 +1,4 @@
-namespace core;
+namespace perf_allocation_core;
 
 import std;
 

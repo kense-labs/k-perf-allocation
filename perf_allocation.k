@@ -1,7 +1,7 @@
 namespace perf_allocation;
 
 import std;
-import .internal.core;
+import .internal.perf_allocation_core;
 
 struct HotspotReport {
     ok:          bool = false,
@@ -30,7 +30,7 @@ fn allocation_sites(sites: const i64[:], bytes: const i64[:]) -> HotspotReport {
         if sid <= 0 || b <= 0 {
             return HotspotReport { ok: false, rc: 1, .. };
         }
-        let found = core::locate_site(site_id[..], n, sid);
+        let found = perf_allocation_core::locate_site(site_id[..], n, sid);
         if found >= 0 { site_b[found] += b; }
         else {
             site_id[n] = sid;
