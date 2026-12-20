@@ -1,6 +1,6 @@
 # k-perf-allocation
 
-K1188 · 内存热点分析 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1188 · 内存热点分析 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 内存分配热点分析器，按调用点 ID 聚合分配字节并找出最大热点调用点及占比千分比。
 
@@ -11,7 +11,7 @@ K1188 · 内存热点分析 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import perf_allocation;`：
 
 ```sh
-k add kense-labs/k-perf-allocation --version "^0.1.0"
+k add kense-labs/k-perf-allocation --version "^0.1.1"
 k lock
 k audit
 ```
