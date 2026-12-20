@@ -11,5 +11,12 @@ fn main() {
     let br = perf_allocation::allocation_sites(s[..], bad_b[..]);
     assert(!br.ok && br.rc == 1);
     assert(perf_allocation::allocation_diagnostic(br.rc) == "empty allocation profile or invalid site/bytes");
+    var emp: i64[>..] = [];
+    let e1 = perf_allocation::allocation_sites(emp[..], emp[..]);
+    assert(!e1.ok && e1.rc == 1);
+    let s2 = [10, 20];
+    let b2 = [50, 300];
+    let r2 = perf_allocation::allocation_sites(s2[..], b2[..]);
+    assert(r2.ok && r2.top_site == 20 && r2.top_bytes == 300);
     print("E2E OK");
 }
