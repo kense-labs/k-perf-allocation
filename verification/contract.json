@@ -1,0 +1,8 @@
+{
+  "scope": "内存分配热点分析器，按调用点 ID 聚合分配字节并找出最大热点调用点及占比千分比。",
+  "domain": "调用点 ID 与分配字节序列共 32 组热点归因统计。",
+  "mutant": [
+    "        if found >= 0 { site_b[found] += b; }",
+    "        if found >= 0 { site_b[found] = b; }"
+  ]
+}
